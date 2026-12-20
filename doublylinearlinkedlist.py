@@ -10,7 +10,7 @@ class LinkedList:
 
     def append(self, new_node):
         temp=self.head
-        if temp:
+        if temp: #if value is not none
             while temp.next:
                 temp=temp.next
             temp.next=new_node
